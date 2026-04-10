@@ -1,0 +1,32 @@
+[
+  {
+    "id": "69cf5410-ef0e-4d43-a674-508e54b5114a",
+    "name": "Sugatha G",
+    "department": "Computer Science",
+    "email": "sugatha.g2024cse@sece.ac.in",
+    "password": "$2a$10$HoPGPOiFSzr9naV270nAmuqxeSsaW/YgzLvuX5B6I31n9vaKK3djG",
+    "role": "student",
+    "createdAt": "2026-04-10T07:29:38.132Z",
+    "registerNumber": "24CS241"
+  },
+  {
+    "id": "3f2fefd1-96c3-4f92-b495-cc0fd98001cf",
+    "name": "Rohan",
+    "department": "Computer Science",
+    "email": "rohan@gmail.com",
+    "password": "$2a$10$IBA.65esFf3MdrZOToNr8eqC1IP0CIvBQg37kNtM0KW9EOezgD8Bm",
+    "role": "advisor",
+    "createdAt": "2026-04-10T08:55:19.512Z",
+    "facultyId": "FAC001"
+  },
+  {
+    "id": "f7d9bd1b-4858-40df-898e-bdc2ae6a8c41",
+    "name": "Nisha ",
+    "department": "Computer Science",
+    "email": "nisha@gmail.com",
+    "password": "$2a$10$BiQ88.ISXxT3vkGVhExxCusGUc6aJVt3XuLB5xo9npJaWV2G67EMq",
+    "role": "hod",
+    "createdAt": "2026-04-10T08:58:33.695Z",
+    "facultyId": "FAC002"
+  }
+]

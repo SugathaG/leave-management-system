@@ -1,0 +1,38 @@
+[
+  {
+    "id": "a631bb1f-d049-4c00-811b-4eea925e8548",
+    "studentId": "69cf5410-ef0e-4d43-a674-508e54b5114a",
+    "studentName": "Sugatha G",
+    "registerNumber": "24CS241",
+    "department": "Computer Science",
+    "leaveType": "sick",
+    "fromDate": "2026-04-10",
+    "toDate": "2026-04-11",
+    "reason": "hhj",
+    "status": "hod_approved",
+    "documentPath": null,
+    "createdAt": "2026-04-10T08:53:11.991Z",
+    "advisorRemarks": null,
+    "hodRemarks": null,
+    "advisorActionDate": "2026-04-10T08:57:14.206Z",
+    "hodActionDate": "2026-04-10T09:00:03.899Z"
+  },
+  {
+    "id": "43479c59-5554-4824-b54e-97fdf665cc57",
+    "studentId": "69cf5410-ef0e-4d43-a674-508e54b5114a",
+    "studentName": "Sugatha G",
+    "registerNumber": "24CS241",
+    "department": "Computer Science",
+    "leaveType": "emergency",
+    "fromDate": "2026-04-10",
+    "toDate": "2026-04-11",
+    "reason": "yuhuj",
+    "status": "pending",
+    "documentPath": null,
+    "createdAt": "2026-04-10T09:28:15.206Z",
+    "advisorRemarks": null,
+    "hodRemarks": null,
+    "advisorActionDate": null,
+    "hodActionDate": null
+  }
+]
